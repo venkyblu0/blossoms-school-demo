@@ -1,7 +1,7 @@
 {
 	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
 	"meta": {
-		"title": "The Blossoms School — website demo (Design 1 · Heritage)",
+		"title": "The Blossoms School — website demo (Design 3 · Campus)",
 		"author": "Scholr Services"
 	},
 	"landingPage": "/",
@@ -15,7 +15,7 @@
 			"step": "installTheme",
 			"themeData": {
 				"resource": "url",
-				"url": "https://raw.githubusercontent.com/venkyblu0/blossoms-school-demo/main/blossoms-heritage.zip"
+				"url": "https://raw.githubusercontent.com/venkyblu0/blossoms-school-demo/main/blossoms-campus.zip"
 			},
 			"options": {
 				"activate": true
